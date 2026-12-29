@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Student Login | Northstar College</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <a class="brand" href="#" aria-label="Northstar College home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <path d="M16 3.5 19 12l8.5 3-8.5 3-3 8.5L13 18l-8.5-3L13 12l3-8.5Z" fill="currentColor"/>
+          <circle cx="16" cy="15" r="3" fill="#fff"/>
+        </svg>
+      </span>
+      <span class="brand-name">northstar<span>college</span></span>
+    </a>
+
+    <section class="login-layout" aria-labelledby="welcome-title">
+      <div class="intro">
+        <span class="eyebrow"><span class="status-dot"></span> STUDENT PORTAL</span>
+        <h1 id="welcome-title">Your next chapter<br>starts <span>here.</span></h1>
+        <p class="intro-copy">Log in to stay on top of classes, connect with your campus, and keep moving toward what’s next.</p>
+        <div class="campus-card">
+          <div class="campus-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="m3 9 9-5 9 5-9 5-9-5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              <path d="M6.5 11v5.2c3.3 2.5 7.7 2.5 11 0V11M21 9v6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <strong>Everything in one place</strong>
+            <span>Courses, schedules &amp; campus updates</span>
+          </div>
+          <span class="campus-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="intro-footer"><span class="footer-line"></span> LEARN. GROW. GO FURTHER.</div>
+      </div>
+
+      <div class="login-card">
+        <div class="card-heading">
+          <p class="card-kicker">GOOD TO SEE YOU</p>
+          <h2>Welcome back</h2>
+          <p class="card-subtitle">Enter your student details to sign in.</p>
+        </div>
+
+        <form action="#" method="post">
+          <label for="student-email">Student email</label>
+          <div class="input-wrap">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3.5" y="5" width="17" height="14" rx="2.5" stroke="currentColor" stroke-width="1.6"/>
+              <path d="m5 7 7 5 7-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <input id="student-email" name="email" type="email" placeholder="you@northstar.edu" autocomplete="username" required>
+          </div>
+
+          <div class="password-label">
+            <label for="student-password">Password</label>
+            <a href="mailto:help@northstar.edu?subject=Password%20reset">Forgot password?</a>
+          </div>
+          <div class="input-wrap">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="4.5" y="10" width="15" height="11" rx="2.5" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <input id="student-password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+          </div>
+
+          <label class="remember">
+            <input type="checkbox" name="remember">
+            <span class="custom-check" aria-hidden="true"></span>
+            <span>Keep me signed in</span>
+          </label>
+
+          <button class="sign-in" type="submit">Sign in <span aria-hidden="true">→</span></button>
+        </form>
+
+        <div class="help-note">
+          <span class="help-icon" aria-hidden="true">?</span>
+          <span>Having trouble signing in? <a href="mailto:help@northstar.edu">Get help</a></span>
+        </div>
+        <p class="security-note"><span aria-hidden="true">▣</span> Your account is protected with secure sign-in.</p>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span>© 2025 Northstar College</span>
+      <div><a href="mailto:help@northstar.edu">Support</a><span class="footer-divider">·</span><a href="#">Privacy</a></div>
+    </footer>
+  </main>
+</body>
+</html>
